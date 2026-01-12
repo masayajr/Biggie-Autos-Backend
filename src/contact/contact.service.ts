@@ -7,10 +7,12 @@ export class ContactService {
   async sendMail({
     name,
     email,
+    phone,
     message,
   }: {
     name: string;
-    email: string;
+    email: string; 
+    phone: number;
     message: string;
   }) {
     try {
@@ -21,7 +23,8 @@ export class ContactService {
         html: `
           <h3>New Contact Message</h3>
           <p><strong>Name:</strong> ${name}</p>
-          <p><strong>Email:</strong> ${email}</p>
+          <p><strong>Email:</strong> ${email}</p> 
+          <p><strong>Email:</strong> ${phone}</p> 
           <p><strong>Message:</strong></p>
           <p>${message}</p>
         `,

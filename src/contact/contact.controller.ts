@@ -7,7 +7,7 @@ export class ContactController {
 
   @Post()
   async sendMail(
-    @Body() body: { name: string; email: string; message: string },
+    @Body() body: { name: string; email: string; phone: number; message: string },
   ) {
     console.log('Contact route hit!', body);
     return this.contactService.sendMail(body);
